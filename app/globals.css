@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&display=swap');
+
+@layer base {
+  * {
+    @apply border-gray-300;
+  }
+  
+  body {
+    @apply bg-white text-black font-sans;
+    font-family: 'Manrope', sans-serif;
+  }
+
+  button {
+    @apply transition-all duration-200;
+  }
+
+  button:hover {
+    @apply opacity-80;
+  }
+
+  button:disabled {
+    @apply opacity-50 cursor-not-allowed;
+  }
+}
+
+@layer utilities {
+  .container-padding {
+    @apply px-6 md:px-10 lg:px-0;
+  }
+}
+
+
+
+
+
+
